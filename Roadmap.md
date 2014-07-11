@@ -60,7 +60,7 @@ Some fonts convention :
 * `Beta-test by people non committed to the PSOM project under Mac & Matlab`
 * `Beta-test by people non committed to the PSOM project under Mac & Octave`
 * `Beta-test by people non committed to the PSOM project under Windows & Matlab`
-* `Beta-test by people non committed to the PSOM project under Windows/Cygwin & Octave& ` -> unfortunately, does not work
+* _Beta-test by people non committed to the PSOM project under Windows/Cygwin & Octave_ -> unfortunately, does not work, at least at this stage
 
 ###Possible future features:
 * Implement a garbage collector separate from the pipeline manager to improve performance
