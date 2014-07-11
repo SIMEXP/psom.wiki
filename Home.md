@@ -4,4 +4,4 @@ Welcome to the PSOM wiki! A few resources are hosted here:
 * The **[guidelines to code pipelines](Pipeline-coding-guidelines)**
 * A summary of **[PSOM tests](PSOM-tests)** on various architectures
 * The **[release notes](Release-notes)**
-* The roadmap of the PSOM project
+* The **[roadmap](Roadmap) of the PSOM project
