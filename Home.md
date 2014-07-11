@@ -1,5 +1,5 @@
 Welcome to the PSOM wiki! A few resources are hosted here:
-* The tutorial on **[How to use PSOM] [How-to-use-PSOM]**
+* The tutorial on **[How to use PSOM](How-to-use-PSOM)**
 * The tutorial on PSOM configuration
 * The guidelines to code pipelines
 * A summary of PSOM tests on various architectures
