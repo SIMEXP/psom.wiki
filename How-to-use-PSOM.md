@@ -69,7 +69,7 @@ It is now possible to run the pipeline using `psom_run_pipeline`. Note that for 
        Analyzing job inputs/outputs, percentage completed :  25 50 75 100- 0.04 sec
 ```
 
-![http://www.bic.mni.mcgill.ca/users/pbellec/data/demo_pipe1.jpg]
+![An example of pipeline dependency graph](https://raw.githubusercontent.com/SIMEXP/psom/master/demo_pipe1.jpg)
 
 The only option that is really necessary to run the pipeline is the name of the logs folder (the "memory" of PSOM). That folder does not have to be created beforehand : 
 ```matlab
@@ -218,7 +218,7 @@ pipeline.cleanup.command     = 'delete(files_clean)';
 pipeline.cleanup.files_clean = pipeline.sample.files_out;
 ```
 The job clean-up is using a new type of attributes 'files_clean'. This means that the job `cleanup` will delete a file, here the output of `sample`. Because `quadratic` and `cubic` are using that file, it is necessary to wait that both of these jobs have completed their execution before starting `cleanup`. The new dependency graph is:
-![http://www.bic.mni.mcgill.ca/users/pbellec/data/demo_pipe2.jpg]
+![An example of pipeline dependency graph](https://raw.githubusercontent.com/SIMEXP/psom/master/demo_pipe2.jpg)
 
 PSOM will let you add the new job without complaint. Of course the jobs that were finished will not be reprocessed : 
 ```matlab
@@ -281,8 +281,7 @@ The flowchart of the pipeline is stored in the logs and can be visualized this w
 >> psom_pipeline_visu(opt.path_logs,'flowchart');
 ```
 
-![http://www.bic.mni.mcgill.ca/users/pbellec/data/demo_pipe2.jpg]
-
+![An example of pipeline dependency graph](https://raw.githubusercontent.com/SIMEXP/psom/master/demo_pipe2.jpg)
 
 #### List the jobs
 
