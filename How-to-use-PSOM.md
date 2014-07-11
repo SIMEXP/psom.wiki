@@ -1,7 +1,7 @@
 This page gives a quick tour of PSOM using a toy example. You can run the code of `psom_demo_pipeline` block by block to replicate this tutorial in a matlab session.
 
 ### What is a pipeline
-In PSOM, a *job* is a Matlab/Octave command that takes files as inputs and produce files as outputs, along with some optional parameters. A *pipeline* is a just a list of jobs. In practice a pipeline is described using a matlab-type structure. The following matlab script is an example of a toy pipeline : 
+In PSOM, a `job` is a Matlab/Octave command that takes files as inputs and produce files as outputs, along with some optional parameters. A `pipeline` is a just a list of jobs. In practice a pipeline is described using a matlab-type structure. The following matlab script is an example of a toy pipeline : 
 
 ```matlab
 psom_gb_vars
