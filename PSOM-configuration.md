@@ -3,32 +3,6 @@ This page describes in detail how to customize the runtime environment of PSOM p
 >> opt.path_logs = '/home/pbellec/svn/psom/trunk/data_demo/';
 ```
 All other options could be set by default and would execute the pipeline in the so-called 'batch' mode. By changing these options, it is possible to get full advantage of multiple CPUs or even distributed computational resources. 
-* [ConfigurationPsom#Testing_a_configuration Testing a configuration]
-* [ConfigurationPsom#System_configuration System configuration]
- * [ConfigurationPsom#Psom_defaults PSOM defaults] 
- * [ConfigurationPsom#Octave_configuration Octave configuration]  
- * [ConfigurationPsom#Batch_mode Batch Mode]  
-* [ConfigurationPsom#Execution_mode Execution mode] 
- * [ConfigurationPsom#Jobs Jobs] 
- * [ConfigurationPsom#Pipeline_manager Pipeline manager] 
-* [ConfigurationPsom#Qsub/Msub_options Qsub/Msub options]
-* [ConfigurationPsom#Shell_options Shell options] 
-* [ConfigurationPsom#Matlab/octave_options Matlab/Octave options] 
- * [ConfigurationPsom#Invoking_Matlab/Octave Invoking Matlab/Octave] 
- * [ConfigurationPsom#Matlab/Octave_initialization Matlab/Octave initialization] 
- * [ConfigurationPsom#Matlab/Octave_search_path Matlab/Octave search path] 
-* [ConfigurationPsom#Minor_tweaks Minor tweaks]
- * [ConfigurationPsom#Debug Debug]
- * [ConfigurationPsom#Update Update]
- * [ConfigurationPsom#Clean Clean]
- * [ConfigurationPsom#Pause Pause]
- * [ConfigurationPsom#Time_between_checks Time between checks]    
- * [ConfigurationPsom#Random_number_generator Random_number_generator]
-* [ConfigurationPsom#Examples Examples]
- * [ConfigurationPsom#All_local All local] 
- * [ConfigurationPsom#All_batch All batch] 
- * [ConfigurationPsom#Batch_and_qsub Batch and qsub] 
- * [ConfigurationPsom#Batch_and_qsub_with_init Batch and qsub with init] 
 
 ###Testing a configuration
 When PSOM is executing a pipeline, it assumes that the configuration is correct. If it is a case, any job failure will not crash PSOM itself, which will generate a comprehensive failure report. However, if the configuration is not correct, PSOM will not necessarily produce informative error messages. This is because a number of choices were made to speed up the PSOM execution that prevent to properly catch errors. There is however a function called `psom_config` that will test step-by-step the process of job submission, and generate context-specific error messages and suggestions to fix the configuration. See the [http://code.google.com/p/psom/wiki/TestPsom test page] for a list of the systems/configurations that have already been tested.
