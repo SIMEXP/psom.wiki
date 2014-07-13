@@ -1,5 +1,3 @@
-#summary Tests of PSOM in different configurations/environments
-
 The test simply consists in running `psom_config` completely without errors. To run the pipeline in 'background' mode, type:
 ```matlab
 opt_pipe.mode = 'background';
