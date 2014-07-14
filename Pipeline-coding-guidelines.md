@@ -67,7 +67,7 @@ outputs, along with a structure to describe some options. The command used to ca
 ```
 See the following  [template](https://github.com/SIMEXP/psom/blob/master/psom_template_brick.m) for an example of code.
 
-==Input/output files==
+####Input/output files
 `files_in` and `files_out` can be a string array, cells of string array or nested structures where each terminal field is of the preceding type. Examples :
 ```matlab
 files_in1 = '/path/my_file.mnc'
