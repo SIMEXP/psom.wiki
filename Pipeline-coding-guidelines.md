@@ -161,7 +161,6 @@ pipeline.slice_timing_subject1_run1 =
     command: ’niak_brick_slice_timing(files_in,files_out,opt)’
    files_in: ’/fmri_preprocess/subject1/motion_correction/func_motor_subject1_mc.mnc’
   files_out: ’/fmri_preprocess/subject1/slice_timing/func_motor_subject1_mc_a.mnc’
-  files_out: {}
         opt: [1x1 struct]
 ```
 
