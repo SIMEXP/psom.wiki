@@ -6,4 +6,3 @@ The pipeline system for Octave and Matlab (PSOM) is a lightweight library to man
 * The **[guidelines to code pipelines](Pipeline-coding-guidelines)**
 * A summary of **[PSOM tests](PSOM-tests)** on various architectures
 * The **[release notes](Release-notes)**
-* The **[roadmap](Roadmap)** of the PSOM project
