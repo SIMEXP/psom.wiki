@@ -1,6 +1,6 @@
 A **pipeline** is a series of **jobs**, i.e. a Matlab/Octave code that takes files as inputs and produces files as outputs. To use PSOM, it is necessary to generate a matlab representation of these jobs using a specific pipeline structure. In order to keep the generation of the pipeline concise, re-usable and readable, some coding guidelines have been developed both for coding the jobs, the modules used by the jobs (aka **bricks**) and finally the pipeline itself.
 
-We provide our software to users running either Octave or Matlab. Therefore code should be written with Matlab/Octave interoperability in mind. Go for the compatible option where both differ. See [this wiki page](https://en.wikibooks.org/wiki/MATLAB_Programming/Differences_between_Octave_and_MATLAB) for a comprehensive list of differences between Matlab and Octave.
+We provide our software to users running either Octave or Matlab. Therefore code should be written with Matlab/Octave interoperability in mind. See [this wiki page](https://en.wikibooks.org/wiki/MATLAB_Programming/Differences_between_Octave_and_MATLAB) for a comprehensive list of differences between Matlab and Octave.
 
 #Jobs
 
