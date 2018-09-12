@@ -2,7 +2,7 @@ A **pipeline** is a series of **jobs**, i.e. a Matlab/Octave code that takes fil
 
 We provide our software to users running either Octave or Matlab. Therefore code should be written with Matlab/Octave interoperability in mind. See [this wiki page](https://en.wikibooks.org/wiki/MATLAB_Programming/Differences_between_Octave_and_MATLAB) for a comprehensive list of differences between Matlab and Octave.
 
-#Jobs
+# Jobs
 
 ##How to set the job parameters
 
